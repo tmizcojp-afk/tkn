@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="description" content="宅建試験対策 一問一答 AI学習サイト。スマホで高速に回せる問題演習と弱点分析。">
+  <title>宅建 一問一答</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- ===== HOME ===== -->
+    <section id="page-home" class="page active">
+      <header class="hero">
+        <h1 class="hero-title">宅建<span class="accent">一問一答</span></h1>
+        <p class="hero-sub">テンポよく回して、合格をつかむ</p>
+      </header>
+      <nav class="topic-grid" id="topic-grid">
+        <button class="topic-card" data-topic="gyouhou" aria-label="宅建業法">
+          <span class="topic-icon">📘</span>
+          <span class="topic-label">業法</span>
+          <span class="topic-acc" id="acc-gyouhou">—</span>
+        </button>
+        <button class="topic-card" data-topic="minpou" aria-label="民法">
+          <span class="topic-icon">⚖️</span>
+          <span class="topic-label">民法</span>
+          <span class="topic-acc" id="acc-minpou">—</span>
+        </button>
+        <button class="topic-card" data-topic="touki" aria-label="登記・区分所有">
+          <span class="topic-icon">📄</span>
+          <span class="topic-label">登記</span>
+          <span class="topic-acc" id="acc-touki">—</span>
+        </button>
+        <button class="topic-card" data-topic="hourei" aria-label="法令上の制限">
+          <span class="topic-icon">🏙️</span>
+          <span class="topic-label">法令</span>
+          <span class="topic-acc" id="acc-hourei">—</span>
+        </button>
+        <button class="topic-card" data-topic="tax" aria-label="税・その他">
+          <span class="topic-icon">💰</span>
+          <span class="topic-label">税</span>
+          <span class="topic-acc" id="acc-tax">—</span>
+        </button>
+      </nav>
+      <button class="btn-stats" id="btn-stats" aria-label="学習統計を見る">📊 学習状況</button>
+    </section>
+
+    <!-- ===== QUIZ ===== -->
+    <section id="page-quiz" class="page">
+      <header class="quiz-header">
+        <button class="btn-back" id="btn-quiz-back" aria-label="ホームに戻る">← 戻る</button>
+        <span class="quiz-topic-label" id="quiz-topic-label"></span>
+      </header>
+
+      <div class="quiz-body">
+        <div class="question-card" id="question-card">
+          <p class="question-text" id="question-text"></p>
+        </div>
+
+        <div class="answer-buttons" id="answer-buttons">
+          <button class="btn-answer btn-maru" id="btn-maru" aria-label="まる">○</button>
+          <button class="btn-answer btn-batsu" id="btn-batsu" aria-label="ばつ">×</button>
+        </div>
+
+        <div class="result-area hidden" id="result-area">
+          <div class="result-badge" id="result-badge"></div>
+          <div class="explanation-box" id="explanation-box"></div>
+          <button class="btn-next" id="btn-next">次へ →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section id="page-stats" class="page">
+      <header class="stats-header">
+        <button class="btn-back" id="btn-stats-back" aria-label="ホームに戻る">← 戻る</button>
+        <h2 class="stats-title">学習状況</h2>
+      </header>
+      <div class="stats-body">
+        <div class="heatmap-grid" id="heatmap-grid"></div>
+        <div class="stats-detail" id="stats-detail"></div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
