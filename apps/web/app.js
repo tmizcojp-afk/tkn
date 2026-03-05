@@ -6,7 +6,7 @@
     'use strict';
 
     // ── Config ─────────────────────────────────────────────
-    const API_BASE = '/api';   // Same origin when served from Pages + Workers
+    const API_BASE = 'https://takken-api.tmiz-co-jp.workers.dev/api';   // Same origin when served from Pages + Workers
 
     const TOPICS = {
         gyouhou: { label: '宅建業法', icon: '📘' },

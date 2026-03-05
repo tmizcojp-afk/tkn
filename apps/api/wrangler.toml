@@ -7,5 +7,5 @@ CORS_ORIGIN = "*"
 
 [[d1_databases]]
 binding = "DB"
-database_name = "takken"
-database_id = "your-database-id"
+database_name = "takken-prod"
+database_id = "8f9d9ebb-e13e-48e2-ab04-75a6647b96b8"
